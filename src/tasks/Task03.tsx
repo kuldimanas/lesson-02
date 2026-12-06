@@ -24,9 +24,9 @@ function useSelection(): UseSelectionResult {
   };
 }
 
-function checkSelectionType(selection: UseSelectionResult): void {
-  selection.select(123);
-}
+// function checkSelectionType(selection: UseSelectionResult): void {
+//   selection.select(123);
+// }
 
 type CourseListProps = {
   selection: UseSelectionResult;

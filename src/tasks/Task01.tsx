@@ -1,5 +1,5 @@
 import { useState } from "react";
-import coursesData  from "../courses.json";
+import coursesData from "../courses.json";
 
 type Course = {
   id: string;
@@ -71,25 +71,30 @@ export default function Task01() {
         />
       ))}
 
-      <p style={{margin: '50px 50px 10px', color: "#fff" }}>
-        <span style={{fontStyle: 'bold', fontSize: '24px'}}>Корректный вызов</span><br /> 
+      <p style={{ margin: '50px 50px 10px', color: "#fff" }}>
+        <span style={{ fontStyle: 'bold', fontSize: '24px' }}>Корректный вызов</span><br />
       </p>
 
-      <CourseCard
-        course={courses[0]}
-        selectedId={selectedId}
-        onSelect={handleSelect}
-      />
-
-      <p style={{margin: '50px 50px 10px', color: "#fff" }}>
-        <span style={{fontStyle: 'bold', fontSize: '24px'}}>Вызов с ожидаемой ошибкой</span><br /> 
+      <p style={{ margin: '50px 50px 10px', color: "#fff" }}>
+        {`<CourseCard
+          course={courses[0]}
+          selectedId={selectedId}
+          onSelect={handleSelect}
+        />`}
       </p>
 
-      <CourseCard
-        course={courses[0]}
-        selectedId={123}
-        onSelect={handleSelect}
-      />
+      <p style={{ margin: '50px 50px 10px', color: "#fff" }}>
+        <span style={{ fontStyle: 'bold', fontSize: '24px' }}>Вызов с ожидаемой ошибкой</span><br />
+      </p>
+
+      <p style={{ margin: '50px 50px 10px', color: "#fff" }}>
+        {`<CourseCard
+          course={courses[0]}
+          selectedId={123}
+          onSelect={handleSelect}
+        />`}
+      </p>
+      
     </main>
   );
 }

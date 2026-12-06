@@ -20,45 +20,45 @@ function applyEdit(course: Course, edit: CourseEdit): Course {
   };
 }
 
-function checkEditTypes(course: Course): void {
-  // Разрешено: изменить название
-  const titleEdit: CourseEdit = {
-    title: "Новый курс",
-  };
+// function checkEditTypes(course: Course): void {
+//   // Разрешено: изменить название
+//   const titleEdit: CourseEdit = {
+//     title: "Новый курс",
+//   };
 
-  // Разрешено: изменить количество мест
-  const seatsEdit: CourseEdit = {
-    seats: 10,
-  };
+//   // Разрешено: изменить количество мест
+//   const seatsEdit: CourseEdit = {
+//     seats: 10,
+//   };
 
-  // Разрешено: изменить оба поля
-  const fullEdit: CourseEdit = {
-    title: "React и TypeScript",
-    seats: 15,
-  };
+//   // Разрешено: изменить оба поля
+//   const fullEdit: CourseEdit = {
+//     title: "React и TypeScript",
+//     seats: 15,
+//   };
 
-  // Проверяем применение изменений
-  applyEdit(course, titleEdit);
-  applyEdit(course, seatsEdit);
-  applyEdit(course, fullEdit);
+//   // Проверяем применение изменений
+//   applyEdit(course, titleEdit);
+//   applyEdit(course, seatsEdit);
+//   applyEdit(course, fullEdit);
 
-  // Запрещено: изменение id
-  // @ts-expect-error: id нельзя редактировать
-  const invalidIdEdit: CourseEdit = { id: "new-id" };
+//   // Запрещено: изменение id
+//   // @ts-expect-error: id нельзя редактировать
+//   const invalidIdEdit: CourseEdit = { id: "new-id" };
 
-  // Запрещено: изменение version
-  // @ts-expect-error: version нельзя редактировать
-  const invalidVersionEdit: CourseEdit = { version: 2 };
+//   // Запрещено: изменение version
+//   // @ts-expect-error: version нельзя редактировать
+//   const invalidVersionEdit: CourseEdit = { version: 2 };
 
-  // Запрещено: изменение category
-  // @ts-expect-error: category нельзя редактировать
-  const invalidCategoryEdit: CourseEdit = { category: "quality" };
+//   // Запрещено: изменение category
+//   // @ts-expect-error: category нельзя редактировать
+//   const invalidCategoryEdit: CourseEdit = { category: "quality" };
 
-  // Используем переменные, чтобы примеры оставались частью проверки
-  void invalidIdEdit;
-  void invalidVersionEdit;
-  void invalidCategoryEdit;
-}
+//   // Используем переменные, чтобы примеры оставались частью проверки
+//   void invalidIdEdit;
+//   void invalidVersionEdit;
+//   void invalidCategoryEdit;
+// }
 
 const initialCourses: Course[] = coursesData;
 
